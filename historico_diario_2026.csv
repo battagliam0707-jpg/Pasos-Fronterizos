@@ -2580,7 +2580,7 @@
 2026-12-08,2026,12 - Diciembre,31,Pasarela La Fraternidad,FORMOSA,PARAGUAY,Peatonal,-25.289700,-57.717200,ABIERTO
 2026-12-08,2026,12 - Diciembre,32,Pehuenche,MENDOZA,CHILE,Vial / Terrestre,-35.983900,-70.402500,ABIERTO
 2026-12-08,2026,12 - Diciembre,33,Vergara,MENDOZA,CHILE,Vial / Terrestre,-35.163600,-70.491900,CERRADO
-2026-12-08,2026,12 - Diciembre,34,Pichachén,NEUQUEN,CHILE,Vial / Terrestre,-37.456900,-71.116700,ABIERTO
+2026-12-08,2026,12 - Diciembre,34,Pichachén,NEUQUEN,CHILE,Vial / Terrestre,-37.456900,-71.116700,CERRADO
 2026-12-08,2026,12 - Diciembre,35,El Condado - La Mamora,SALTA,BOLIVIA,Vial / Terrestre,-22.383300,-64.566700,ABIERTO
 2026-12-08,2026,12 - Diciembre,36,Yaciretá - Yaciretá,CORRIENTES,PARAGUAY,Vial / Terrestre,-27.487670,-56.686010,ABIERTO
 2026-12-08,2026,12 - Diciembre,37,Puerto Libertad - Puerto Domingo Martínez de Irala,MISIONES,PARAGUAY,Fluvial / Marítimo,-25.964800,-54.603900,CERRADO
@@ -2592,7 +2592,7 @@
 2026-12-08,2026,12 - Diciembre,42,Puerto Piray - Puerto 7 de Agosto,MISIONES,PARAGUAY,Fluvial / Marítimo,-26.469700,-54.716900,ABIERTO
 2026-12-08,2026,12 - Diciembre,43,Puerto Montecarlo - Puerto Ape Aime,MISIONES,PARAGUAY,Fluvial / Marítimo,-26.559400,-54.803900,ABIERTO
 2026-12-08,2026,12 - Diciembre,44,Puerto Rico - Puerto Triunfo,MISIONES,PARAGUAY,Fluvial / Marítimo,-26.798900,-55.025600,CERRADO
-2026-12-08,2026,12 - Diciembre,45,Pérez Rosales,RIO NEGRO,CHILE,Vial / Terrestre,-41.063100,-71.816400,CERRADO
+2026-12-08,2026,12 - Diciembre,45,Pérez Rosales,RIO NEGRO,CHILE,Vial / Terrestre,-41.063100,-71.816400,ABIERTO
 2026-12-08,2026,12 - Diciembre,46,Vuriloche,RIO NEGRO,CHILE,Vial / Terrestre,-41.225000,-71.833300,CERRADO
 2026-12-08,2026,12 - Diciembre,47,Río Manso,RIO NEGRO,CHILE,Vial / Terrestre,-41.503600,-71.849200,CERRADO
 2026-12-08,2026,12 - Diciembre,48,Río Puelo,CHUBUT,CHILE,Vial / Terrestre,-42.100000,-71.733300,CERRADO
@@ -2601,7 +2601,7 @@
 2026-12-08,2026,12 - Diciembre,50,Río Encuentro,CHUBUT,CHILE,Vial / Terrestre,-43.588900,-71.755600,CERRADO
 2026-12-08,2026,12 - Diciembre,51,Puerto Oasis - Capitan Meza,MISIONES,PARAGUAY,Fluvial / Marítimo,-26.970800,-55.248600,CERRADO
 2026-12-08,2026,12 - Diciembre,52,Triana,CHUBUT,CHILE,Vial / Terrestre,-45.676100,-71.705600,ABIERTO
-2026-12-08,2026,12 - Diciembre,53,Río Frías,CHUBUT,CHILE,Fluvial / Marítimo,-44.558300,-71.733300,ABIERTO
+2026-12-08,2026,12 - Diciembre,53,Río Frías,CHUBUT,CHILE,Fluvial / Marítimo,-44.558300,-71.733300,CERRADO
 2026-12-08,2026,12 - Diciembre,54,Pampa Alta,CHUBUT,CHILE,Vial / Terrestre,-45.222500,-71.675000,ABIERTO
 2026-12-08,2026,12 - Diciembre,55,Coyhaique,CHUBUT,CHILE,Vial / Terrestre,-45.556900,-71.733100,ABIERTO
 2026-12-08,2026,12 - Diciembre,56,Puerto Iguazu - Puerto Tres Fronteras,MISIONES,PARAGUAY,Fluvial / Marítimo,-25.593300,-54.578800,CERRADO
@@ -2612,7 +2612,7 @@
 2026-12-08,2026,12 - Diciembre,60,Puerto Ita Ibate - Panchito Lopez,CORRIENTES,PARAGUAY,Fluvial / Marítimo,-27.425000,-57.333300,CERRADO
 2026-12-08,2026,12 - Diciembre,61,Puerto Yahape - Puerto Cerrito,CORRIENTES,PARAGUAY,Fluvial / Marítimo,-27.366700,-57.666700,CERRADO
 2026-12-08,2026,12 - Diciembre,62,Puerto Garruchos - Garruchos,CORRIENTES,BRASIL,Fluvial / Marítimo,-28.183300,-55.633300,CERRADO
-2026-12-08,2026,12 - Diciembre,63,Río Don Guillermo,SANTA CRUZ,CHILE,Vial / Terrestre,-51.258900,-72.345600,CERRADO
+2026-12-08,2026,12 - Diciembre,63,Río Don Guillermo,SANTA CRUZ,CHILE,Vial / Terrestre,-51.258900,-72.345600,ABIERTO
 2026-12-08,2026,12 - Diciembre,64,Río Mosco,SANTA CRUZ,CHILE,Vial / Terrestre,-48.489400,-72.552800,ABIERTO
 2026-12-08,2026,12 - Diciembre,65,Puerto La Cruz - Itaqui,CORRIENTES,BRASIL,Fluvial / Marítimo,-29.179234,-56.632488,CERRADO
 2026-12-08,2026,12 - Diciembre,66,Puerto Monte Caseros - Bella Union,CORRIENTES,URUGUAY,Fluvial / Marítimo,-30.254700,-57.624200,ABIERTO
@@ -2638,7 +2638,7 @@
 2026-12-08,2026,12 - Diciembre,85,Puerto Santa Eloisa - Belen,ENTRE RIOS,URUGUAY,Fluvial / Marítimo,-30.761606,-57.822300,CERRADO
 2026-12-08,2026,12 - Diciembre,86,Puerto Paranacito - Nueva Palmira,ENTRE RIOS,URUGUAY,Fluvial / Marítimo,-33.716700,-58.650000,ABIERTO
 2026-12-08,2026,12 - Diciembre,87,El Soberbio - Porto Soberbo,MISIONES,BRASIL,Vial / Terrestre,-27.298200,-54.193700,CERRADO
-2026-12-08,2026,12 - Diciembre,88,Puerto Alba Posse - Porto Maua,MISIONES,BRASIL,Fluvial / Marítimo,-27.571300,-54.679200,CERRADO
+2026-12-08,2026,12 - Diciembre,88,Puerto Alba Posse - Porto Maua,MISIONES,BRASIL,Fluvial / Marítimo,-27.571300,-54.679200,ABIERTO
 2026-12-08,2026,12 - Diciembre,89,Panambí - Vera Cruz,MISIONES,BRASIL,Vial / Terrestre,-27.730000,-54.914200,CERRADO
 2026-12-08,2026,12 - Diciembre,90,Valle Hermoso,SAN JUAN,CHILE,Vial / Terrestre,-30.783140,-70.283190,CERRADO
 2026-12-08,2026,12 - Diciembre,91,Quebrada Fría,SAN JUAN,CHILE,Vial / Terrestre,-32.083200,-70.339970,CERRADO
